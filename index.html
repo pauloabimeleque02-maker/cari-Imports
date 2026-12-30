@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cari Imports | Assistência Técnica Especializada</title>
+    <meta
+      name="description"
+      content="Assistência técnica especializada em manutenção de celulares, iPhones, headsets, fones sem fio e acessórios. Diagnóstico preciso, transparência nos orçamentos e atendimento rápido pelo WhatsApp."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#000000" />
+
+    <meta property="og:title" content="Seu equipamento em boas mãos | Cari Imports" />
+    <meta
+      property="og:description"
+      content="Manutenção de celulares, troca de telas, baterias, áudio e acessórios com transparência e qualidade."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+
+  <body>
+    <div id="header-root"></div>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <span class="eyebrow">Assistência Técnica Especializada</span>
+            <h1>Seu equipamento em <span class="text-gradient">boas mãos.</span></h1>
+            <p class="hero-subtitle">
+              Manutenção profissional de celulares, iPhones, headsets, fones sem fio e acessórios
+              com diagnóstico técnico detalhado, transparência no orçamento e agilidade no atendimento.
+            </p>
+            <div class="hero-actions">
+              <a
+                href="#contato"
+                id="hero-whatsapp-btn"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Solicitar orçamento pelo WhatsApp
+              </a>
+              <a href="#servicos" class="btn btn-secondary">Conheça nossos serviços</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-frame">
+              <img
+                id="hero-device-img"
+                src="./public/assets/img/produtoiphone.png"
+                alt="iPhone e equipamentos da Cari Imports"
+                loading="eager"
+                onerror="this.onerror=null; this.src='./public/assets/img/logocariimports.jpg';"
+              />
+              <div class="hero-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Diagnóstico técnico e atendimento ágil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="servicos">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Nossos Serviços</span>
+            <h2>Soluções completas para o seu dispositivo</h2>
+            <p>
+              Clique em qualquer serviço abaixo para pré-selecioná-lo no formulário de orçamento e
+              agilizar o atendimento.
+            </p>
+          </div>
+          <div class="services-grid" id="services-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="equipamentos">
+        <div class="container">
+          <div class="section-heading center">
+            <span class="eyebrow">Equipamentos</span>
+            <h2>Dispositivos que vendemos</h2>
+            <p>Estrutura preparada para diagnósticos e reparos em diferentes linhas eletrônicas.</p>
+          </div>
+          <div class="devices-grid" id="devices-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="sobre">
+        <div class="container about-grid">
+          <div class="about-content reveal">
+            <span class="eyebrow">Sobre nós</span>
+            <h2 id="about-title">Compromisso técnico e atendimento transparente</h2>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+          </div>
+          <ul class="about-highlights reveal" id="about-highlights"></ul>
+        </div>
+      </section>
+
+      <section class="section" id="diferenciais">
+        <div class="container">
+          <div class="section-heading center">
+            <span class="eyebrow">Por que escolher a nossa assistência</span>
+            <h2>Nossos diferenciais</h2>
+            <p>Cuidado técnico aliado a uma comunicação clara em todas as etapas.</p>
+          </div>
+          <div class="differentials-grid" id="differentials-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="como-funciona">
+        <div class="container">
+          <div class="section-heading center">
+            <span class="eyebrow">Passo a Passo</span>
+            <h2>Como funciona o atendimento</h2>
+            <p>Um fluxo simples, rápido e transparente do primeiro contato até a entrega.</p>
+          </div>
+          <div class="steps-grid" id="steps-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="avaliacoes">
+        <div class="container">
+          <div class="section-heading center">
+            <span class="eyebrow">Avaliações</span>
+            <h2>O que nossos clientes dizem</h2>
+            <p>Espaço estruturado para receber depoimentos reais de clientes atendidos.</p>
+          </div>
+          <div id="reviews-container"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contato">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Contato</span>
+            <h2>Solicite seu orçamento</h2>
+            <p>
+              Preencha os dados ao lado para enviar sua solicitação já formatada diretamente para o
+              nosso WhatsApp.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info-panel">
+              <div class="contact-details" id="contact-details"></div>
+              <div class="map-container" id="map-container"></div>
+            </div>
+
+            <div class="form-card reveal">
+              <h3>Formulário de orçamento</h3>
+              <p class="form-subtitle">Retornamos com o diagnóstico inicial e orientações.</p>
+
+              <form id="quote-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Nome completo</label>
+                    <input type="text" id="name" name="name" placeholder="Seu nome" required />
+                    <span class="error-msg" data-error-for="name"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone">WhatsApp / Telefone</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="(85) 99999-9999"
+                      required
+                    />
+                    <span class="error-msg" data-error-for="phone"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="device">Equipamento</label>
+                    <select id="device" name="device" required>
+                      <option value="">Selecione...</option>
+                      <option value="Smartphone">Smartphone</option>
+                      <option value="Headset">Headset</option>
+                      <option value="Fone sem fio">Fone sem fio</option>
+                      <option value="Notebook">Notebook</option>
+                      <option value="Computador">Computador</option>
+                      <option value="Tablet">Tablet</option>
+                      <option value="Outro dispositivo">Outro dispositivo</option>
+                    </select>
+                    <span class="error-msg" data-error-for="device"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="service">Serviço desejado</label>
+                    <select id="service" name="service" required>
+                      <option value="">Selecione...</option>
+                    </select>
+                    <span class="error-msg" data-error-for="service"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Descrição do defeito</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Informe a marca/modelo e o problema apresentado..."
+                    required
+                  ></textarea>
+                  <span class="error-msg" data-error-for="message"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                  Enviar orçamento pelo WhatsApp
+                </button>
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-root"></div>
+
+    <a
+      href="#contato"
+      id="floating-whatsapp"
+      class="floating-whatsapp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Falar pelo WhatsApp"
+    ></a>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
